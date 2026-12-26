@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi, I'm youzi-39NO1 👋
 
-<!--
-**youzi-39NO1/youzi-39NO1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**39 · Hatsune Miku** 💙
 
-Here are some ideas to get you started:
+欢迎来到我的 GitHub！这里记录想法、项目与探索。
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📦 Explore
+
+[浏览我的仓库 →](https://github.com/youzi-39NO1?tab=repositories)
+
+---
+
+<sub>Thanks for stopping by · 39 💙</sub>
